@@ -2,11 +2,9 @@
 ; 3dfxvs.inf
 ;
 ; Installation inf for the 3dfx Interactive, Inc. VSA based Adapters.
-; Windows 2000 / XP
+; Windows XP
 ;
-; 3dfx Wide Driver 1.7
-; Based on the Windows 2000 / XP inf modified by Amigamerlin <amigamerlin@3dfxzone.it>
-; http://www.3dfxzone.it
+; Copyright 2026 - https://github.com/NejcDolicanin/3dfx_Wide_driver_XP
 ;-----------------------------------------------------------------------
 
 [Version]
@@ -16,7 +14,7 @@ ClassGUID={4D36E968-E325-11CE-BFC1-08002BE10318}
 Class=Display
 ;CatalogFile=
 ;mm/dd/yyyy, version
-DriverVer=12/27/2026, 5.01.2600.0002
+DriverVer=12/30/2026, 5.01.2600.0002
 
 [DestinationDirs]
 DefaultDestDir   = 11
