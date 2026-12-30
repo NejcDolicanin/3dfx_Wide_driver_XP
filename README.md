@@ -1,7 +1,7 @@
 # 3dfx Wide driver
 3dfx Wide driver for Windows XP
 
-<img width="2448" height="1843" alt="IMG_20260726_175645" src="https://github.com/user-attachments/assets/66d7033f-4d5c-4390-ae55-e4a9fac18864" />
+<img width="2040" height="1536" alt="IMG_20261230_154450" src="https://github.com/user-attachments/assets/0c35827c-c4f0-4bf1-a9e7-2f2f55c0fafe" />
 
 For Voodoo 4/5 video cards, on Windows XP!
 <br/> <br/>
