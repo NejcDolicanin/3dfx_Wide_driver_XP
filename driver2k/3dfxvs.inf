@@ -691,7 +691,7 @@ HKR,Default\"%VramOpt%","HTML Help",,"hh ms-its:3dfx%20Voodoo5%20Help.chm::/Adva
 
 HKR,Default\"Cursor",Control,,"Combo"
 HKR,Default\"Cursor",List,,"Use Software Cursor,Use Hardware Cursor"
-HKR,Default\"Cursor",Value,,"0"
+HKR,Default\"Cursor",Value,,"1"
 HKR,Default\"Cursor",Default,,"1"
 HKR,Default\"Cursor",Localisation,,""Cursor""
 HKR,Default\"Cursor","Tweak Map",,"0,1"
